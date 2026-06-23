@@ -19,6 +19,15 @@ testable model boundary, an evaluation harness, `mypy --strict`, and CI. Runs of
 with no API key.
 `Python · Claude · Pydantic · responsible-AI · evaluation`
 
+**[Rural Banking Transformation Network (RBTN)](https://github.com/brycef05/rural-banking-transformation-network)**
+An open-source modernization framework helping community, rural, and agricultural
+banks and credit unions adopt modern technology — AI, cybersecurity, digital banking,
+analytics — affordably, without losing the local relationships that make them
+irreplaceable. Consulting-grade: costed 3-year roadmaps, a technology-maturity model,
+vendor scorecards, operational SOPs, bank-size playbooks, and ROI calculators — every
+recommendation rated for cost, risk, and ROI.
+`strategy · responsible-AI · banking · agriculture · public-interest`
+
 *More public case studies of my quantitative and data-pipeline work are on the way (see
 pinned repositories).*
 
