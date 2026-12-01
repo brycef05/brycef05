@@ -28,15 +28,32 @@ vendor scorecards, operational SOPs, bank-size playbooks, and ROI calculators �
 recommendation rated for cost, risk, and ROI.
 `strategy · responsible-AI · banking · agriculture · public-interest`
 
-*More public case studies of my quantitative and data-pipeline work are on the way (see
-pinned repositories).*
+**[RACH — Rural America Community Health](https://github.com/brycef05/RACH)**
+An open-source platform and operating toolkit for launching affordable,
+volunteer-powered community fitness centers in small rural American towns.
+`Next.js · TypeScript · Prisma · public-interest`
+
+### 📈 Quantitative case studies
+
+**[Algorithmic Trading Infrastructure](https://github.com/brycef05/algorithmic-trading-case-study)**
+How I engineer reliable backtesting, data, and execution infrastructure for algorithmic
+trading — the architecture and the hard parts, without the proprietary strategy.
+
+**[Daily Equity-Screening Pipeline](https://github.com/brycef05/equity-screener-case-study)**
+A scheduled pipeline that scans the US equity universe daily, scores it through a
+multi-stage process, and produces a ranked shortlist — without the proprietary scoring logic.
+
+**[Python Practice](https://github.com/brycef05/python-practice)**
+Learning in public: Jupyter notebooks simulating trading edges in dice, card draws, and
+blackjack card counting with numpy and matplotlib.
 
 ---
 
 ### 🛠️ What I'm working on
 
 - **Quantitative & algorithmic trading systems** — backtesting, scoring pipelines, and
-  live execution infrastructure (private; public case study in progress).
+  live execution infrastructure (private; see the
+  [public case study](https://github.com/brycef05/algorithmic-trading-case-study)).
 - **AI applications with Claude** — agents, document workflows, and evaluation harnesses
   for public-interest use.
 - **Data pipelines & automation** — turning messy real-world inputs into decisions.
