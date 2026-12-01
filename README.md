@@ -4,9 +4,6 @@ I build **quantitative research and algorithmic trading systems**: backtesting e
 market-data pipelines, and live execution infrastructure — plus AI systems and automation.
 I care about getting the statistics right before risking capital.
 
-My north star: serious systems in service of meaningful problems. I'd rather ship one
-well-engineered tool a real organization can use than ten flashy demos.
-
 ---
 
 ### 📈 Quantitative research & trading
