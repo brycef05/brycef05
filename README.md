@@ -1,8 +1,6 @@
 # Hi, I'm Bryce 👋
 
-I build **AI systems, quantitative/trading infrastructure, and automation** — and I
-care most about pointing that kind of engineering at **conservation, forestry,
-agriculture, and rural communities.**
+I build **AI systems, quantitative/trading infrastructure, and automation** 
 
 My north star: serious systems in service of meaningful problems. I'd rather ship one
 well-engineered tool a real organization can use than ten flashy demos.
